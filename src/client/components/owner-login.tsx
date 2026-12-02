@@ -51,6 +51,7 @@ export function OwnerLogin({ passwordSet, onSignedIn }: { passwordSet: boolean; 
         <Button type="submit" className="min-h-11 w-full" disabled={busy || !password || !passwordSet}>
           {busy ? "Signing in..." : "Sign in"}
         </Button>
+        <a href="/book" className="flex min-h-11 items-center justify-center text-sm text-primary underline">Book an appointment</a>
       </form>
     </main>
   );
